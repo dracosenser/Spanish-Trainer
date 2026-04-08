@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>STAMP Sprint Spanish</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="auth-shell" class="auth-shell"></div>
+    <div id="app-shell" class="app-shell hidden"></div>
+    <audio id="tts-audio-player" preload="auto" class="hidden"></audio>
+
+    <div id="quick-grade-modal" class="modal hidden" aria-hidden="true">
+      <div class="modal-card">
+        <div class="modal-head">
+          <div>
+            <p class="eyebrow">AI grading</p>
+            <h3>Detailed proficiency review</h3>
+          </div>
+          <button id="modal-close" class="icon-button" aria-label="Close">x</button>
+        </div>
+        <div class="modal-body">
+          <label class="field">
+            <span>Skill</span>
+            <select id="modal-mode">
+              <option value="writing">Writing</option>
+              <option value="speaking">Speaking transcript</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Prompt</span>
+            <input id="modal-prompt" type="text" placeholder="Describe your plans after school." />
+          </label>
+          <label class="field">
+            <span>Response</span>
+            <textarea id="modal-response" rows="8" placeholder="Paste your Spanish here..."></textarea>
+          </label>
+          <button id="modal-submit" class="primary-button wide-button">Run full review</button>
+          <div id="modal-result" class="result-card hidden"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
